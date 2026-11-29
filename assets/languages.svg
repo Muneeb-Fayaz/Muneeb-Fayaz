@@ -11,27 +11,27 @@
   <text x="25" y="35" class="t">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="52" width="445" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.0" y="52" width="192.9" height="10" fill="#3572A5"/>
-    <rect x="217.4" y="52" width="149.4" height="10" fill="#e34c26"/>
-    <rect x="366.3" y="52" width="49.3" height="10" fill="#f1e05a"/>
-    <rect x="415.1" y="52" width="44.8" height="10" fill="#663399"/>
-    <rect x="459.4" y="52" width="8.9" height="10" fill="#4F5D95"/>
-    <rect x="467.8" y="52" width="2.7" height="10" fill="#DA5B0B"/>
+    <rect x="25.0" y="52" width="195.6" height="10" fill="#3572A5"/>
+    <rect x="220.1" y="52" width="147.7" height="10" fill="#e34c26"/>
+    <rect x="367.3" y="52" width="49.1" height="10" fill="#f1e05a"/>
+    <rect x="415.9" y="52" width="44.2" height="10" fill="#663399"/>
+    <rect x="459.5" y="52" width="8.8" height="10" fill="#4F5D95"/>
+    <rect x="467.8" y="52" width="2.6" height="10" fill="#DA5B0B"/>
     <rect x="469.9" y="52" width="0.5" height="10" fill="#15dcdc"/>
     <rect x="470.0" y="52" width="0.5" height="10" fill="#565f89"/>
   </g>
   <circle cx="30" cy="88" r="5" fill="#3572A5"/>
   <text x="42" y="92" class="l">Python</text>
-  <text x="230" y="92" class="v" text-anchor="end">43.2%</text>
+  <text x="230" y="92" class="v" text-anchor="end">43.8%</text>
   <circle cx="255" cy="88" r="5" fill="#e34c26"/>
   <text x="267" y="92" class="l">HTML</text>
-  <text x="455" y="92" class="v" text-anchor="end">33.5%</text>
+  <text x="455" y="92" class="v" text-anchor="end">33.1%</text>
   <circle cx="30" cy="116" r="5" fill="#f1e05a"/>
   <text x="42" y="120" class="l">JavaScript</text>
-  <text x="230" y="120" class="v" text-anchor="end">11.0%</text>
+  <text x="230" y="120" class="v" text-anchor="end">10.9%</text>
   <circle cx="255" cy="116" r="5" fill="#663399"/>
   <text x="267" y="120" class="l">CSS</text>
-  <text x="455" y="120" class="v" text-anchor="end">9.9%</text>
+  <text x="455" y="120" class="v" text-anchor="end">9.8%</text>
   <circle cx="30" cy="144" r="5" fill="#4F5D95"/>
   <text x="42" y="148" class="l">PHP</text>
   <text x="230" y="148" class="v" text-anchor="end">1.9%</text>

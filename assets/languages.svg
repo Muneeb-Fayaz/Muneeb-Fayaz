@@ -11,8 +11,8 @@
   <text x="25" y="35" class="t">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="52" width="445" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.0" y="52" width="201.9" height="10" fill="#3572A5"/>
-    <rect x="226.4" y="52" width="136.1" height="10" fill="#e34c26"/>
+    <rect x="25.0" y="52" width="202.0" height="10" fill="#3572A5"/>
+    <rect x="226.5" y="52" width="136.1" height="10" fill="#e34c26"/>
     <rect x="362.0" y="52" width="58.7" height="10" fill="#f1e05a"/>
     <rect x="420.2" y="52" width="41.4" height="10" fill="#663399"/>
     <rect x="461.1" y="52" width="7.5" height="10" fill="#4F5D95"/>

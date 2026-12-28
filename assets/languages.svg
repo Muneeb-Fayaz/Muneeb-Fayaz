@@ -22,7 +22,7 @@
   </g>
   <circle cx="30" cy="88" r="5" fill="#3572A5"/>
   <text x="42" y="92" class="l">Python</text>
-  <text x="230" y="92" class="v" text-anchor="end">45.7%</text>
+  <text x="230" y="92" class="v" text-anchor="end">45.8%</text>
   <circle cx="255" cy="88" r="5" fill="#e34c26"/>
   <text x="267" y="92" class="l">HTML</text>
   <text x="455" y="92" class="v" text-anchor="end">30.2%</text>
